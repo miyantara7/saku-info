@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; --ink: #102f29; --green: #126557; --rule: #ccdbd0; }
+body { margin: 0; background: #f5f8f2; color: var(--ink); font: 18px/1.6 system-ui, sans-serif; }
+main, header, footer { width: min(1100px, 90%); margin-inline: auto; }
+header, footer, nav, .brand, .action, aside li { display: flex; align-items: center; }
+header, footer, aside li { justify-content: space-between; }
+header { padding: 24px 0; border-bottom: 1px solid var(--rule); }
+a { color: var(--green); text-underline-offset: .19em; }
+header a, .action { text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid #d68d17; outline-offset: 5px; }
+.brand { gap: 10px; font-size: 26px; font-weight: 750; letter-spacing: -.04em; }
+.brand img { border-radius: 12px; }
+nav, footer { gap: 1.6em; font-weight: 600; font-size: 15px; }
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 8%; align-items: center; padding: 82px 0; }
+h1, h2 { line-height: 1.08; letter-spacing: -.045em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(46px, 6.4vw, 78px); }
+h2 { font-size: clamp(30px, 4.5vw, 46px); }
+p { margin: 1.3em 0; }
+.tag { font-size: 13px; font-weight: 720; text-transform: uppercase; letter-spacing: .11em; color: var(--green); margin: 0 0 18px; }
+.action { gap: 1.1em; border-radius: 32px; background: var(--green); color: white; padding: 13px 22px; width: fit-content; font-weight: 640; font-size: 16px; }
+aside { padding: clamp(24px, 3.2vw, 44px); color: white; background: #104d44; border-radius: 28px; box-shadow: 0 16px 36px #0d543916; }
+aside .tag, small { display: block; color: #c2eee0; }
+aside ul { list-style: none; margin: 26px 0; padding: 0; }
+aside li { padding: 14px 0; gap: 8px; border-top: 1px solid #ffffff33; }
+aside b { font-size: 17px; font-variant-numeric: tabular-nums; font-weight: 580; }
+aside li:first-child b { color: #bff3ae; }
+small { font-size: 14px; }
+#gmail, article { max-width: 730px; margin: auto; padding: 60px 0; }
+#gmail { border-top: 1px solid var(--rule); }
+article h1 { font-size: clamp(41px, 6vw, 62px); }
+article h2 { font-size: 28px; margin: 46px 0 0; }
+article p { margin: 14px 0; }
+ol { padding-left: 1.45em; }
+ol li { padding: .45em 0 .45em .4em; }
+ol li::marker { font-weight: bold; color: var(--green); }
+footer { padding: 28px 0 42px; border-top: 1px solid var(--rule); flex-wrap: wrap; }
+@media (max-width: 780px) {
+  body { font-size: 16px; }
+  header { padding: 16px 0; }
+  nav, footer { gap: 14px; font-size: 14px; }
+  .brand { font-size: 22px; gap: 6px; }
+  .brand img { width: 32px; height: 32px; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 36px; padding: 42px 0; }
+  aside { padding: 20px; }
+  aside b { font-size: 15px; }
+  article, #gmail { padding: 40px 0; }
+}
